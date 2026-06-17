@@ -17,8 +17,8 @@ spec:
       containers:
         - name: api-service
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
-          imagePullPolicy: {{ .Values.image.pullPolicy }}
-        ports:
+          imagePullPolicy: "{{ .Values.image.pullPolicy }}"
+          ports:
             - containerPort: {{ .Values.service.targetPort }}
           env:
             - name: PORT

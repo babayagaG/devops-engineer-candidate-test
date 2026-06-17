@@ -4,7 +4,7 @@ kind: Kustomization
 namespace: apps
 
 helmGlobals:
-  chartHome: ../../../helm-chart
+  chartHome: ../../../helm-charts
 
 helmCharts:
   - name: api-service
@@ -17,7 +17,7 @@ helmCharts:
 
 # Pin the image for the sandbox.
 images:
-  - name: api
+  - name: api-service
     newTag: sandbox
 
 # Give the workload a small resource floor in the sandbox.

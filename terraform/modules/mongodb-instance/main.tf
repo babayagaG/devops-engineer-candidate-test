@@ -7,7 +7,7 @@ resource "google_compute_instance" "mongodb" {
   boot_disk {
     initialize_params {
       image = "debian-cloud/debian-11"
-      size  = var.disk_siz_gb
+      size  = var.disk_size_gb
     }
   }
 

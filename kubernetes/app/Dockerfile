@@ -4,7 +4,7 @@
 # number of problems ranging from "it won't build" to "it works but you would
 # never ship this". Fix what you can; note what you can't.
 
-FROM node:18-slimm
+FROM node:18-slim
 
 # Install some tooling we "might need" for debugging in the container.
 RUN apt-get update && apt-get install -y curl vim build-essential

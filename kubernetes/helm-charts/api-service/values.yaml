@@ -2,8 +2,8 @@ replicaCount: 1
 
 image:
   repository: api-service
-  tag: latest
-  pullPolicy: Always
+  tag: sandbox
+  pullPolicy: IfNotPresent
 
 service:
   port: 80
@@ -14,8 +14,8 @@ service:
 mongo:
   db: api_service
   # Single host, no replicaSet parameter.
-  uri: "mongodb://api_user:sup3rs3cr3t-changeme@mongodb-0.mongodb.svc.cluster.local:27017/api_service?authSource=admin"
-  password: "sup3rs3cr3t-changeme"
+  uri: "mongodb://mongodb-0.mongodb.data.svc.cluster.local:27017/api_service?replicaSet=rs0"
+  password: ""
 
 resources: {}
 

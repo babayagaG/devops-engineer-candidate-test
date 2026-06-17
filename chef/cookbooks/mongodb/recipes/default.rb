@@ -22,6 +22,7 @@ bash 'init-replica-set' do
   code <<-EOH
     mongo --eval "rs.initiate()"
   EOH
+  not if 'mongo --quiet --eval "rs.status().ok"'
 end
 
 template '/etc/mongod.conf' do
